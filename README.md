@@ -1,6 +1,6 @@
-# Sibisrinivas B
+# Sibi
 
-Solo builder working on local-first document AI at [Torvex Labs](https://github.com/torvexlabs).
+Working on local-first document AI at [Torvex Labs](https://github.com/torvexlabs).
 
 Building open-source tools for PDF extraction, benchmark evaluation, ONNX inference, and evidence-grounded retrieval.
 

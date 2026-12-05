@@ -1,6 +1,6 @@
 # B. Sibisrinivas
 
-Independent researcher working on document AI at [Torvex Labs](https://github.com/torvexlabs).
+Independent researcher working on document AI at.
 
 I work on reading tables in documents: recovering their structure, reading their text, and scoring the result.
 

@@ -1,18 +1,5 @@
-# B. Sibisrinivas
+B. Sibisrinivas, independent ML researcher. I study vision models that are lightweight, fast and accurate on data they were not trained on.
 
-Independent researcher working on document AI at.
+**LynxTSR: An 11.9M-Parameter Table Structure Recognizer That Holds Up Away From Its Training Data** (submitted to arXiv, December 2026) · [code](https://github.com/torvexlabs/lynxtsr)
 
-I work on reading tables in documents: recovering their structure, reading their text, and scoring the result.
-
-**Current work**
-
-- [LynxTEDS](https://github.com/torvexlabs/lynxteds): TEDS and TEDS-S for table recognition, with the same scores as the official code, 78 to 724 times faster. `pip install lynxteds`
-- LynxTSR and LynxOCR: a table structure recogniser and an OCR model for tables. To be released in December 2026.
-
-
-
-**Earlier tools**
-
-- [UniMERNet ONNX](https://github.com/torvexlabs/unimernet-onnx): ONNX Runtime inference for UniMERNet formula recognition.
-- [Torvex Extract](https://github.com/torvexlabs/torvex-extract) and [Torvex Bench](https://github.com/torvexlabs/torvex-bench): a PDF extraction engine and its benchmark harness.
-- [ClearVault](https://github.com/sibisrinivasb/clearvault): evidence retrieval for financial and compliance documents.
+[LinkedIn](https://www.linkedin.com/in/sibisrinivasb) · [ORCID](https://orcid.org/0009-0007-9548-427X)

@@ -1,0 +1,106 @@
+{
+  "version": "v1.0.0",
+  "entity": {
+    "type": "individual",
+    "role": "contributor",
+    "name": "B. Sibisrinivas",
+    "email": "sibisrinivasb@gmail.com",
+    "description": "I'm a mechanical engineer turned independent ML researcher from Dindigul, Tamil Nadu, India. I've been publishing open-source document tools since June 2026. I've had 11 pull requests merged into external repositories (transformers, timm, docTR, VLMEvalKit and lmms-eval) and 20+ are still open. I also maintain two Apache-2.0 projects of my own, LynxTSR and LynxTEDS.\n\nMy merged PRs: https://github.com/search?q=author%3Asibisrinivasb+is%3Apr+is%3Amerged+-user%3Asibisrinivasb+-user%3Atorvexlabs&type=pullrequests&s=created&o=asc\n\nMy paper (preprint): https://doi.org/10.5281/zenodo.25075476\n\nI want to keep reusing, adapting, fixing and speeding up the open tools people use to read and score documents, and keep my own models small enough to run on a normal laptop.",
+    "webpageUrl": {
+      "url": "https://github.com/sibisrinivasb"
+    }
+  },
+  "projects": [
+    {
+      "guid": "upstream-contributions",
+      "name": "My upstream contributions",
+      "description": "My individual contributions to external repositories, submitted upstream as pull requests. This is a personal contribution record, not a project I represent.\n\nMerged (11):\n- transformers #50934: 690 DETR-family models on the Hugging Face Hub (about 150,000 downloads a month) could not load. The fix loads all of them.\n- transformers #51027: a second loading crash, in 282 older DETR-family models. A maintainer co-authored it and widened the guard to all backbones.\n- timm #2904: corrected the HGNetV2 B0-B3 stem\n- docTR #2272: LynxTSR added to docTR as a model\n- docTR #2225, #2226, #2270: the MASTER ONNX export, merged cells in the HTML export, a TEDS-S metric\n- VLMEvalKit #1908, #1913 and lmms-eval #1743: faster table scoring with the same scores (five lmms-eval tasks went from about 82 minutes to 8 seconds)\n- lmms-eval #1817: long texts in two scorers (nltk's 2,000-character limit)\n\nAll merged PRs: https://github.com/search?q=author%3Asibisrinivasb+is%3Apr+is%3Amerged+-user%3Asibisrinivasb+-user%3Atorvexlabs&type=pullrequests&s=created&o=asc",
+      "webpageUrl": {
+        "url": "https://github.com/search?q=author%3Asibisrinivasb+is%3Apr+is%3Amerged+-user%3Asibisrinivasb+-user%3Atorvexlabs&type=pullrequests&s=created&o=asc"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/sibisrinivasb"
+      },
+      "licenses": [
+        "spdx:Apache-2.0",
+        "spdx:MIT"
+      ],
+      "tags": [
+        "machine-learning",
+        "ocr",
+        "document-ai",
+        "evaluation",
+        "python",
+        "pytorch"
+      ]
+    },
+    {
+      "guid": "lynxteds",
+      "name": "LynxTEDS",
+      "description": "A fast, exact tree edit distance library for Python, with the TEDS / TEDS-S scores used to evaluate table recognition. The kernel is compiled and it installs with pip. It is a drop-in replacement for apted, zss and IBM's official TEDS code. You change one import and existing code gives the same answers, 299x faster than apted, 2,522x faster than zss and 724x faster for TEDS.\n\n- VLMEvalKit and lmms-eval have adopted it, and docTR uses it as a metric.\n- It is fast enough to be the reward in reinforcement learning (GRPO, for example). On a laptop, 3.5 million scorings take 19.6 minutes instead of about 4.6 days.\n\nWheels for Windows, Linux and macOS. Version 0.3.0 on PyPI. DOI 10.5281/zenodo.24739230",
+      "webpageUrl": {
+        "url": "https://pypi.org/project/lynxteds/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/torvexlabs/lynxteds"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "evaluation",
+        "benchmarking",
+        "tree-edit-distance",
+        "machine-learning",
+        "developer-tools",
+        "python"
+      ]
+    },
+    {
+      "guid": "lynxtsr",
+      "name": "LynxTSR",
+      "description": "A small model (11.88M parameters) that reads a table's rows, columns and merged cells from its picture. LynxOCR, in the same package, reads the text too, so a picture of a table becomes machine-readable HTML, Markdown, CSV or Excel.\n\n- It runs on ordinary hardware. A table takes 111 ms on a laptop CPU (21.7 ms on its GPU) and 1.1 s on a budget phone, and it also runs in a browser tab. Your files stay on your device.\n- It works on tables in 11 Indian languages, in scripts it never saw in training (IIT Bombay's MUSTARD benchmark).\n- I trained it on one laptop (about 27 hours on an 8 GB GPU).\n- It is now part of docTR, and works inside Docling through a plugin.\n- In my paper I compared eight open models. It was the fastest, with the best average score over four public benchmarks and the top score on MUSTARD.\n\nVersion 0.2.0 on PyPI. DOI 10.5281/zenodo.24990994\nDemo: https://torvexlabs-lynxtsr.static.hf.space/",
+      "webpageUrl": {
+        "url": "https://torvexlabs-lynxtsr.static.hf.space/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/torvexlabs/lynxtsr"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "table-recognition",
+        "ocr",
+        "document-ai",
+        "computer-vision",
+        "onnx",
+        "machine-learning"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-india",
+        "type": "bank",
+        "description": "Bank transfer to an Indian bank account. Details by email if the grant is approved."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "document-tools-fellowship",
+        "status": "active",
+        "name": "Open Document-AI Tools Fellowship (3 months)",
+        "description": "I'll do this full time for three months, 6 to 8 hours a day. I'm asking Rs 30,000 a month, Rs 90,000 in total, one-time, ideally paid upfront. I have no employer or other funding for this work, so this covers my expenses and lets me focus on it.\n\nWhat I'll build is the next step of LynxTSR. Today it reads one table. I want it to read a whole PDF page on an ordinary laptop, by adding existing open models to the pipeline.\n\nMonth 1: add a page layout model in front of LynxTSR and LynxOCR.\nMonth 2: add a formula model, UniMERNet, which I already converted to ONNX: https://github.com/torvexlabs/unimernet-onnx\nMonth 3: make it an end-to-end PDF parsing tool and release it, measure its speed and scores on a laptop CPU next to tools like Docling, and publish a write-up.\n\nI'll also keep my open pull requests moving through review. Some of them:\nhttps://github.com/microsoft/onnxruntime/pull/34493 and https://github.com/microsoft/onnxruntime/pull/34494 (float16 converter fixes)\nhttps://github.com/docling-project/docling/pull/5680 (table text fix)\nhttps://github.com/AISBench/benchmark/pull/751 (faster table scoring)\n\nI'll post a progress update on the FOSS United forum every two weeks. I'd like to continue after the three months.",
+        "amount": 90000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "bank-india"
+        ]
+      }
+    ],
+    "history": []
+  }
+}
